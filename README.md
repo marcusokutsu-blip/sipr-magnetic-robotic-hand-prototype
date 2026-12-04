@@ -1,8 +1,8 @@
 # SIPR Magnetic Robotic Hand — Prototype Deliverable
 
-Prototype-ready package. Feasibility and speed of movement are co-equal priorities. Speed bar is Rush E: 27.7 note onsets per second. Then net-neutral materials, cost, off-the-shelf parts, and time to first unit.
+Feasibility and speed are co-equal. The piano stroke is an internal baseline. Comparison with other hands uses their published tests: joint speed in degrees per second, hand-close time, and fingertip force.
 
-Sandbox simulations only. Nothing in this repository is a measured hand.
+Sandbox only. The hand has not been measured. No placement or printed-slop figure is reported.
 
 ## License
 
@@ -10,31 +10,27 @@ MIT. Copyright (c) 2026 Marcus Scott Okutsu. Same terms as the SIPR meteorologic
 
 ## Contents
 
-- [SIPR_Magnetic_Hand_Prototype_Feasibility.md](SIPR_Magnetic_Hand_Prototype_Feasibility.md) — feasibility, BOM, materials, timeline
+- [SIPR_Magnetic_Hand_Comparison.md](SIPR_Magnetic_Hand_Comparison.md) — catalog-matched speed and fingertip force
+- [sim/sipr_hand_catalog_benchmark.py](sim/sipr_hand_catalog_benchmark.py) — those tests
+- [SIPR_Magnetic_Hand_RushE_Benchmark.md](SIPR_Magnetic_Hand_RushE_Benchmark.md) — piano baseline only, not the comparison
+- [SIPR_Magnetic_Hand_Prototype_Feasibility.md](SIPR_Magnetic_Hand_Prototype_Feasibility.md) — BOM, materials, timeline
 - [SIPR_Magnetic_Hand_Optimized.md](SIPR_Magnetic_Hand_Optimized.md) — production target
-- [SIPR_Magnetic_Hand_RushE_Benchmark.md](SIPR_Magnetic_Hand_RushE_Benchmark.md) — speed bar: Rush E, 27.7 notes/s
-- [SIPR_Magnetic_Hand_Comparison.md](SIPR_Magnetic_Hand_Comparison.md) — sandbox results set next to published hands
-- [sim/sipr_hand_rush_e_speed.py](sim/sipr_hand_rush_e_speed.py) — down/up stroke, trill, run, placement
 
-## Prototype targets
+## Catalog results (sandbox)
 
-- Same-finger repeat ≥ 16 notes/s, two-finger trill ≥ 20, pipelined run ≥ 28
-- Placement ≤ 1 mm (black keys). Printed ±2 mm is a white-key demonstrator only
-- Residual force 8–15 N at 2–4 mm gap
-- Cost < $250 with catalog parts
-- Time to first residual-controlled grasp: under 1 week
-- Materials: recyclable PETG/PLA, ferrite + limited NdFeB, full disassembly
-- Residual token (R, H, G, L) with ligament latching and thermal ceiling
+- Prototype flexion, average over 0–90°: 384°/s in 234 ms. Inspire four-finger rating is 260°/s.
+- Prototype hand close: 234 ms. Inspire E2/F1 list 0.8 s.
+- Prototype fingertip force at full close: 3.0 N. Inspire finger is 10 N, thumb 15 N, Shadow DEX-EE at least 8 N. Mid-stroke is 0.17 N.
 
 ## Simulation
 
 ```bash
 cd sim
-python sipr_hand_rush_e_speed.py
+python sipr_hand_catalog_benchmark.py
 ```
 
 ## House rules
 
-Given first. Constitutive second. Open named. No fifth face. Hardware and residual controller co-designed. Simulated numbers are not hardware results.
+Given first. Constitutive second. Open named. No fifth face. Simulated numbers are not hardware results.
 
 Author: Marcus Scott Okutsu · Independent researcher · Clovis, California · 2026-12-03
