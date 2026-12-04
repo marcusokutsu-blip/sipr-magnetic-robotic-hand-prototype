@@ -23,7 +23,7 @@ A soft-iron silicone would not do this. It follows field strength, not polarity,
 
 ## Catalog force this is sized for
 
-Lever is 90 mm. Gap is held at 3 mm. From the constant-gap table in the comparison note:
+Lever is 90 mm. Gap is held at 3 mm. This is the optimized column in SIPR_Magnetic_Hand_Comparison.md.
 
 | Joint | Arm | Gap force held at 3 mm | Fingertip force, flat across the stroke |
 |---|---|---|---|
@@ -36,7 +36,7 @@ Thirty-six newtons is about twice the prototype peak. The array is larger. The s
 
 One coil. Close command is positive current. Muscle stack attracts. Ligament, opposite polarity, advances into the pocket.
 
-Sandbox timing with a 0.4 ms coil and a 20 ms polymer: the filler reaches 80% of the pocket at 33 ms, just after the 26 ms constant-gap close, with the fingertip already at 10 N. Current then sheds to zero. The pocket keeps the wedge, so the 10 N hold does not need holding current. Reverse current reaches a retracted filler in about 8 ms.
+Sandbox timing with the 0.4 ms coil and a 20 ms polymer. Finger flexion, 36 N at 25 mm, 55 g: 22.4 ms, 4011°/s average. Thumb flexion, 54 N, 70 g: 20.7 ms. Thumb lateral over 65°: 17.6 ms. The filler reaches 80% of the pocket at 32.6 ms. That lock is the hand-close time. Fingertip force is already 10.0 N on the finger and 15.0 N on the thumb while the wedge is still seating, and it is flat from open to closed. Current then sheds to zero. The pocket keeps the wedge. Reverse current retracts the filler in about 8 ms.
 
 The two motions start together. They do not finish in the same millisecond. The polymer is the slow leg.
 

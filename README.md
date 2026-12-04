@@ -14,13 +14,12 @@ MIT. Copyright (c) 2026 Marcus Scott Okutsu. Same terms as the SIPR meteorologic
 - [sim/sipr_hand_catalog_benchmark.py](sim/sipr_hand_catalog_benchmark.py) — those tests
 - [SIPR_Magnetic_Hand_RushE_Benchmark.md](SIPR_Magnetic_Hand_RushE_Benchmark.md) — piano baseline only, not the comparison
 - [SIPR_Magnetic_Hand_Prototype_Feasibility.md](SIPR_Magnetic_Hand_Prototype_Feasibility.md) — BOM, materials, timeline
-- [SIPR_Magnetic_Hand_Optimized.md](SIPR_Magnetic_Hand_Optimized.md) — production target
+- [SIPR_Magnetic_Hand_Optimized.md](SIPR_Magnetic_Hand_Optimized.md) — constant-gap hand with the opposite-polarity ligament lock
 
 ## Catalog results (sandbox)
 
-- Prototype flexion, average over 0–90°: 384°/s in 234 ms. Inspire four-finger rating is 260°/s.
-- Prototype hand close: 234 ms. Inspire E2/F1 list 0.8 s.
-- Prototype fingertip force at full close: 3.0 N. Inspire finger is 10 N, thumb 15 N, Shadow DEX-EE at least 8 N. Mid-stroke is 0.17 N.
+- Prototype flexion, average over 0–90°: 384°/s in 234 ms. Fingertip force 3.0 N closed, 0.17 N at mid-stroke.
+- Optimized flexion, constant 3 mm gap: 4011°/s in 22.4 ms. Fingertip force 10.0 N finger and 15.0 N thumb, flat. Hand close 32.6 ms, set by the ligament lock.
 
 ## Simulation
 
