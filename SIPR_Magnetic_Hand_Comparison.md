@@ -64,6 +64,6 @@ The joint has to keep the magnet faces inside the strong band while the phalanx 
 
 A 25 mm arm and 36 N held at 3 mm clears the 10 N finger bar. The thumb needs 54 N on that same arm to clear 15 N. Both stay far above 260°/s in this model, so buying the newtons does not give the speed back. Thirty-six newtons at 3 mm is about twice the prototype peak. That is a larger array or a better return path, not a different actuator, and it has not been built.
 
-Which bar matters is a use decision. The mechanism decision is not. The opening gap cannot be strengthened into the catalog band. The constant gap can, and the speed rating still clears.
+Which bar matters is a use decision. The mechanism decision is not. The opening gap cannot be strengthened into the catalog band. The constant gap can, and the speed rating still clears. The optimized hand books that constant gap, and books the lock as an opposite-polarity hard-magnetic ligament on the same coil. The filler sits in a side pocket, not in the force gap. See SIPR_Magnetic_Hand_Optimized.md.
 
 Constitutive only. No fifth face. Not a measured hand, and not a claim over a hand that has been built.
