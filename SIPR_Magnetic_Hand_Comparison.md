@@ -47,4 +47,23 @@ The earlier 8–15 N figure was magnet-gap residual, not fingertip force. It is 
 
 No repeatability row. Nothing in the model measures millimeters of placement.
 
+## Strength path
+
+Speed and strength are different jobs. A piano key is about 0.8 N, so the baseline hand already has the newtons for that and speed is the constraint there. A catalog grasp rating is 8–15 N at the fingertip, and this hand is short of that through the stroke.
+
+Adding magnets to the opening-gap joint does not close the gap. At mid-stroke the 15 mm arm has opened the gap to 14.8 mm, and the force is 0.057 of the closed peak. Holding 10 N there would require a closed peak of about 1059 N. That is not a finger.
+
+The joint has to keep the magnet faces inside the strong band while the phalanx swings. A scroll or cam that holds a 3 mm gap across 90° makes fingertip force flat: torque is peak force times arm, divided by the same 90 mm lever. Mass in the model grows with the array (25 g of link, 15 g of magnets at 18 N).
+
+| Arm | Gap force for 10 N | Gap force for 15 N | Finger average | Thumb average |
+|---|---|---|---|---|
+| 15 mm | 60 N | 90 N | 3074°/s, 29 ms | 3237°/s |
+| 20 mm | 45 N | 67.5 N | 3326°/s, 27 ms | 3543°/s |
+| 25 mm | 36 N | 54 N | 3513°/s, 26 ms | 3778°/s |
+| 30 mm | 30 N | 45 N | 3659°/s, 25 ms | 3965°/s |
+
+A 25 mm arm and 36 N held at 3 mm clears the 10 N finger bar. The thumb needs 54 N on that same arm to clear 15 N. Both stay far above 260°/s in this model, so buying the newtons does not give the speed back. Thirty-six newtons at 3 mm is about twice the prototype peak. That is a larger array or a better return path, not a different actuator, and it has not been built.
+
+Which bar matters is a use decision. The mechanism decision is not. The opening gap cannot be strengthened into the catalog band. The constant gap can, and the speed rating still clears.
+
 Constitutive only. No fifth face. Not a measured hand, and not a claim over a hand that has been built.
