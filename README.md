@@ -32,4 +32,4 @@ python sipr_hand_catalog_benchmark.py
 
 Given first. Constitutive second. Open named. No fifth face. Simulated numbers are not hardware results.
 
-Author: Marcus Scott Okutsu · Independent researcher · Clovis, California · 2026-12-03
+Author: Marcus Scott Okutsu · Independent researcher · Fresno, California · 2026-12-03
