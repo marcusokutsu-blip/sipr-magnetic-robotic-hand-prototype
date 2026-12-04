@@ -1,17 +1,19 @@
 # SIPR Magnetic Robotic Hand — Prototype Deliverable
 
-Prototype-ready package prioritizing feasibility, net-neutral materials, cost, off-the-shelf components, and speed to first working unit. Optimized version removes the off-the-shelf constraint after validation.
+Prototype-ready package. Feasibility and speed of movement are co-equal priorities. Speed bar is Rush E: 27.7 note onsets per second. Then net-neutral materials, cost, off-the-shelf parts, and time to first unit.
 
 ## Contents
 
 - [SIPR_Magnetic_Hand_Prototype_Feasibility.md](SIPR_Magnetic_Hand_Prototype_Feasibility.md) — feasibility, BOM, materials, timeline
 - [SIPR_Magnetic_Hand_Optimized.md](SIPR_Magnetic_Hand_Optimized.md) — production target
-- [sim/sipr_hand_prototype_sim.py](sim/sipr_hand_prototype_sim.py) — multi-finger residual + kinematic simulation
-- Prior residual controller notes retained in SIPR project
+- [SIPR_Magnetic_Hand_RushE_Benchmark.md](SIPR_Magnetic_Hand_RushE_Benchmark.md) — speed bar: Rush E, 27.7 notes/s
+- [sim/sipr_hand_rush_e_speed.py](sim/sipr_hand_rush_e_speed.py) — down/up stroke, trill, run, placement
 
 ## Prototype targets
 
-- Residual force 8–15 N at 2–4 mm gap (fine-motor demonstration)
+- Same-finger repeat ≥ 16 notes/s, two-finger trill ≥ 20, pipelined run ≥ 28
+- Placement ≤ 1 mm (black keys). Printed ±2 mm is a white-key demonstrator only
+- Residual force 8–15 N at 2–4 mm gap
 - Cost < $250 with catalog parts
 - Time to first residual-controlled grasp: under 1 week
 - Materials: recyclable PETG/PLA, ferrite + limited NdFeB, full disassembly
@@ -21,11 +23,8 @@ Prototype-ready package prioritizing feasibility, net-neutral materials, cost, o
 
 ```bash
 cd sim
-pip install numpy matplotlib pillow
-python sipr_hand_prototype_sim.py
+python sipr_hand_rush_e_speed.py
 ```
-
-Produces residual dynamics plots and a grasp animation GIF showing fingers closing under residual control.
 
 ## House rules
 
